@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+
+Sitemap: https://dg-elom.github.io/optitscrus-maquette/sitemap-index.xml
